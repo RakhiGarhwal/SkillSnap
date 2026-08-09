@@ -37,28 +37,27 @@ function Home() {
 
         <div className="hero-content">
 
-          <p className="tagline">
-            AI-POWERED PORTFOLIO GENERATOR
-          </p>
+          <p className="tagline hero-animate hero-animate-1">
+  AI-POWERED PORTFOLIO GENERATOR
+</p>
 
-          <h1>
-            Build your portfolio
-            <br />
-            <span>with AI ✨</span>
-          </h1>
+<h1 className="hero-animate hero-animate-2">
+  Build your portfolio
+  <br />
+  <span>with AI ✨</span>
+</h1>
 
-          <p className="hero-description">
-            Turn your skills, projects and experience into
-            a beautiful professional portfolio website.
-          </p>
+<p className="hero-description hero-animate hero-animate-3">
+  Turn your skills, projects and experience into
+  a beautiful professional portfolio website.
+</p>
 
-          <button
-            className="hero-btn"
-            onClick={() => navigate('/login')}
-          >
-            Create Your Website
-          </button>
-
+<button
+  className="hero-btn hero-animate hero-animate-4"
+  onClick={() => navigate('/login')}
+>
+  Create Your Website
+</button>
         </div>
 
       </main>

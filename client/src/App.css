@@ -60,6 +60,8 @@ body {
   font-weight: 500;
 
   cursor: pointer;
+
+  transition: color 0.25s ease;
 }
 
 .login-btn:hover {
@@ -220,10 +222,31 @@ body {
   transition: 0.2s ease;
 }
 
+.hero-btn {
+  border: none;
+
+  background: #121358;
+  color: #ffffff;
+
+  padding: 16px 32px;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+
+  box-shadow: 0 8px 20px rgba(18, 19, 88, 0.15);
+}
+
 .hero-btn:hover {
   background: #232F72;
+  transform: translateY(-4px);
 
-  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(18, 19, 88, 0.22);
 }
 
 
@@ -273,4 +296,41 @@ body {
   .hero-content {
     padding: 60px 20px;
   }
+}
+
+/* =========================
+   HERO ENTRANCE ANIMATIONS
+========================= */
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-animate {
+  opacity: 0;
+  animation: heroFadeUp 0.8s ease forwards;
+}
+
+.hero-animate-1 {
+  animation-delay: 0.15s;
+}
+
+.hero-animate-2 {
+  animation-delay: 0.35s;
+}
+
+.hero-animate-3 {
+  animation-delay: 0.55s;
+}
+
+.hero-animate-4 {
+  animation-delay: 0.75s;
 }
