@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import './Login.css'
 
 function Login() {
@@ -40,11 +41,10 @@ function Login() {
 
         </form>
 
-        <p className="signup-text">
-          Don't have an account?
-          <span> Sign up</span>
-        </p>
-
+       <p className="signup-text">
+  Don't have an account?{" "}
+  <Link to="/signup">Sign up</Link>
+</p>
       </div>
 
     </div>

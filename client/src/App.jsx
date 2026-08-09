@@ -10,6 +10,7 @@ import Experience from "./pages/Experience";
 import Generate from "./pages/Generate";
 import Portfolio from "./pages/Portfolio";
 import Templates from "./pages/Templates";
+import Signup from "./pages/Signup";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
 <Route path="/generate" element={<Generate />} />
 <Route path="/portfolio" element={<Portfolio />} />
 <Route path="/templates" element={<Templates />} />
+<Route path="/signup" element={<Signup />} />
       </Routes>
     </BrowserRouter>
   )

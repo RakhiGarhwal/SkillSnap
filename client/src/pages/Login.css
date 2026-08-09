@@ -122,3 +122,13 @@
   font-weight: 600;
   cursor: pointer;
 }
+.signup-text a {
+  color: #36ada3;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
