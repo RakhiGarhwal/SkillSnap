@@ -1,0 +1,584 @@
+/* =========================
+   MAIN PAGE
+========================= */
+
+.portfolio-page {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+  transition: 0.4s ease;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.portfolio-navbar {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.portfolio-logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.portfolio-logo span {
+  color: var(--accent);
+}
+
+.download-btn {
+  border: none;
+  background: var(--primary);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.download-btn:hover {
+  background: var(--accent);
+  transform: translateY(-2px);
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.portfolio-container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 70px 25px;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.portfolio-hero {
+  background: var(--card);
+  border-radius: 24px;
+  padding: 80px 40px;
+  text-align: center;
+
+  box-shadow:
+    0 20px 50px rgba(40, 70, 80, 0.10);
+
+  border: 1px solid var(--border);
+}
+
+.hero-inner {
+  max-width: 750px;
+  margin: auto;
+}
+
+.portfolio-tagline,
+.section-label {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.portfolio-hero h1 {
+  font-size: 64px;
+  line-height: 1.05;
+  margin: 18px 0 8px;
+  color: var(--primary);
+}
+
+.portfolio-hero h2 {
+  font-size: 27px;
+  color: var(--accent);
+  margin: 0 0 20px;
+}
+
+.portfolio-about {
+  max-width: 650px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 13px 22px;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.primary-btn {
+  border: none;
+  background: var(--primary);
+  color: white;
+}
+
+.primary-btn:hover {
+  background: var(--accent);
+  transform: translateY(-2px);
+}
+
+.secondary-btn {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--border);
+}
+
+.secondary-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.portfolio-section {
+  margin-top: 70px;
+}
+
+.portfolio-section > h2 {
+  color: var(--primary);
+  font-size: 34px;
+  margin: 10px 0 25px;
+}
+
+.about-section {
+  max-width: 800px;
+}
+
+.about-section p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-list span {
+  background: var(--card);
+  color: var(--primary);
+  padding: 11px 20px;
+  border-radius: 30px;
+  border: 1px solid var(--border);
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.skill-list span:hover {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  background: var(--card);
+  padding: 30px;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+
+  box-shadow:
+    0 10px 30px rgba(40, 70, 80, 0.07);
+
+  transition: 0.25s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-number {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.project-card h3 {
+  color: var(--primary);
+  font-size: 21px;
+  margin-top: 0;
+}
+
+.project-card p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.project-tags {
+  display: flex;
+  gap: 8px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.project-tags span {
+  background: var(--background);
+  color: var(--primary);
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.project-btn {
+  border: none;
+  background: var(--accent);
+  color: white;
+  padding: 11px 17px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+/* =========================
+   EXPERIENCE
+========================= */
+
+.experience-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.experience-year {
+  color: var(--accent);
+  font-weight: 800;
+  min-width: 120px;
+}
+
+.experience-box h3 {
+  color: var(--primary);
+  margin-top: 0;
+}
+
+.experience-box p {
+  color: var(--muted);
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-section {
+  margin-top: 90px;
+  padding: 65px 30px;
+  text-align: center;
+
+  background: var(--primary);
+  color: white;
+  border-radius: 25px;
+}
+
+.contact-section .section-label {
+  color: var(--accent);
+}
+
+.contact-section h2 {
+  font-size: 38px;
+  line-height: 1.2;
+  margin: 15px 0 30px;
+}
+
+.contact-section .primary-btn {
+  background: var(--accent);
+}
+
+
+/* =====================================================
+   DESIGN 1 — MODERN
+===================================================== */
+
+.design-modern .portfolio-hero {
+  border-radius: 24px;
+}
+
+.design-modern .portfolio-container {
+  max-width: 1050px;
+}
+
+
+/* =====================================================
+   DESIGN 2 — CREATIVE
+===================================================== */
+
+.design-creative .portfolio-hero {
+  text-align: left;
+  border-radius: 35px;
+  background:
+    linear-gradient(
+      135deg,
+      var(--card),
+      var(--background)
+    );
+}
+
+.design-creative .hero-inner {
+  margin-left: 0;
+}
+
+.design-creative .portfolio-hero h1 {
+  font-size: 72px;
+}
+
+.design-creative .hero-buttons {
+  justify-content: flex-start;
+}
+
+.design-creative .projects-grid {
+  grid-template-columns: 1fr 1fr;
+}
+
+
+/* =====================================================
+   DESIGN 3 — PROFESSIONAL
+===================================================== */
+
+.design-professional .portfolio-hero {
+  text-align: left;
+  border-radius: 8px;
+}
+
+.design-professional .hero-inner {
+  margin-left: 0;
+}
+
+.design-professional .hero-buttons {
+  justify-content: flex-start;
+}
+
+.design-professional .portfolio-section {
+  border-left: 4px solid var(--accent);
+  padding-left: 25px;
+}
+
+
+/* =====================================================
+   DESIGN 4 — MINIMAL
+===================================================== */
+
+.design-minimal {
+  background: var(--card);
+}
+
+.design-minimal .portfolio-navbar {
+  border-bottom: none;
+}
+
+.design-minimal .portfolio-hero {
+  box-shadow: none;
+  border: none;
+  padding: 110px 30px;
+  border-radius: 0;
+}
+
+.design-minimal .portfolio-section {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.design-minimal .contact-section {
+  border-radius: 0;
+}
+
+
+/* =====================================================
+   DESIGN 5 — ELEGANT
+===================================================== */
+
+.design-elegant .portfolio-hero {
+  background: var(--primary);
+  color: white;
+  border-radius: 4px;
+}
+
+.design-elegant .portfolio-hero h1 {
+  color: white;
+  font-family: Georgia, serif;
+}
+
+.design-elegant .portfolio-hero h2 {
+  color: var(--accent);
+}
+
+.design-elegant .portfolio-about {
+  color: rgba(255,255,255,0.75);
+}
+
+.design-elegant .portfolio-tagline {
+  color: var(--accent);
+}
+
+.design-elegant .primary-btn {
+  background: var(--accent);
+}
+
+.design-elegant .secondary-btn {
+  color: white;
+  border-color: rgba(255,255,255,0.3);
+}
+
+.design-elegant .project-card,
+.design-elegant .experience-box {
+  border-radius: 4px;
+}
+
+
+/* =====================================================
+   DESIGN 6 — BOLD
+===================================================== */
+
+.design-bold .portfolio-hero {
+  background:
+    linear-gradient(
+      135deg,
+      var(--primary),
+      var(--accent)
+    );
+
+  color: white;
+  border: none;
+  border-radius: 35px;
+}
+
+.design-bold .portfolio-hero h1 {
+  color: white;
+  font-size: 70px;
+}
+
+.design-bold .portfolio-hero h2 {
+  color: white;
+}
+
+.design-bold .portfolio-about {
+  color: rgba(255,255,255,0.85);
+}
+
+.design-bold .portfolio-tagline {
+  color: white;
+}
+
+.design-bold .primary-btn {
+  background: white;
+  color: var(--primary);
+}
+
+.design-bold .secondary-btn {
+  color: white;
+  border-color: rgba(255,255,255,0.5);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+
+  .portfolio-container {
+    padding: 40px 18px;
+  }
+
+  .portfolio-hero {
+    padding: 55px 25px;
+  }
+
+  .portfolio-hero h1,
+  .design-bold .portfolio-hero h1,
+  .design-creative .portfolio-hero h1 {
+    font-size: 45px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-box {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    width: 100%;
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .portfolio-navbar {
+    padding: 0 20px;
+  }
+
+  .download-btn {
+    padding: 9px 13px;
+    font-size: 12px;
+  }
+
+  .portfolio-logo {
+    font-size: 22px;
+  }
+
+}

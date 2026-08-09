@@ -1,0 +1,198 @@
+.questions-page {
+  min-height: 100vh;
+  padding: 60px 20px;
+
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #f4fbfc 35%,
+    #dff5f5 70%,
+    #b9e8e6 100%
+  );
+
+  box-sizing: border-box;
+}
+
+.questions-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.questions-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.form-tag {
+  color: #36ada3;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.questions-header h1 {
+  font-size: 42px;
+  color: #121358;
+  margin: 0 0 15px;
+}
+
+.questions-header h1 span {
+  color: #36ada3;
+}
+
+.questions-header p {
+  color: #52627a;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+/* Form Card */
+
+.question-card {
+  background: rgba(255, 255, 255, 0.96);
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  border: 1px solid rgba(54, 173, 163, 0.15);
+
+  box-shadow: 0 20px 50px rgba(18, 19, 88, 0.12);
+}
+
+
+/* Progress */
+
+.progress {
+  width: 100%;
+  height: 7px;
+
+  background: #e8eef5;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  width: 20%;
+  height: 100%;
+
+  background: #36ada3;
+
+  border-radius: 10px;
+}
+
+.step-text {
+  font-size: 13px;
+  color: #64748b;
+
+  margin-bottom: 30px;
+}
+
+
+/* Inputs */
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #121358;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+
+  padding: 14px 15px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d7dfe8;
+
+  border-radius: 9px;
+
+  background: white;
+
+  font-size: 15px;
+
+  font-family: Arial, sans-serif;
+
+  outline: none;
+
+  transition: 0.2s;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #36ada3;
+
+  box-shadow: 0 0 0 3px rgba(54, 173, 163, 0.12);
+}
+
+
+/* Next Button */
+
+.next-btn {
+  width: 100%;
+
+  border: none;
+
+  padding: 15px;
+
+  border-radius: 9px;
+
+  background: #121358;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.next-btn:hover {
+  background: #232f72;
+
+  transform: translateY(-2px);
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .questions-page {
+    padding: 35px 15px;
+  }
+
+  .questions-header h1 {
+    font-size: 32px;
+  }
+
+  .question-card {
+    padding: 25px;
+  }
+
+}
