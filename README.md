@@ -7,3 +7,4 @@ AI-powered portfolio website generator.
 ## Team
 - Rakhi Garhwal
 - Muskan
+SKILLSNAP-AI PORTFOLIO GENERATOR
